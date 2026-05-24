@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JL Portafolio</title>
+    <link rel="stylesheet" href="css/style.css" type="text/css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Acme&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Luckiest+Guy&display=swap" rel="stylesheet">
+</head>
+<meta name="description" content="Jl Portafolio">
+<head>
+<body>
+    <header>
+        <h1 class="titulo" style="color: rgba(175, 138, 250, 1); font-size: xxx-large;">JL Portafolio</h1>
+    </header>
+    <div class="nav-bg">
+        <nav class="navegacion-principal contenedor">
+            <a href="index.html">Inicio</a>
+            <a href="sobre-mi.html">Sobre mi</a>
+            <a href="works.html">Works</a>
+            <a href="contactame.html">Contactame</a>
+        </nav>
+    </div>
+    <div class="contacto-contenedor">
+
+    <section class="contacto-izq">
+        <h1 class="contacto-titulo">Redes sociales</h1>
+        <div class="contacto-item">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/7/7e/Gmail_icon_%282020%29.svg" alt="Gmail" class="contacto-icon">
+            <p>laverdejhoan52@gmail.com</p>
+        </div>
+        <div class="contacto-item">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp" class="contacto-icon">
+            <p>5152361651</p>
+        </div>
+    </section>
+
+    <section class="contacto-der">
+    <h1 class="profesional-titulo">Contactame</h1>
+    <div class="formulario">
+        <input type="text" placeholder="Tu nombre" class="campo">
+        <input type="email" placeholder="Tu correo" class="campo">
+        <textarea placeholder="Cuéntame sobre tu proyecto..." class="campo campo-mensaje"></textarea>
+        <button class="btn-enviar">Enviar mensaje</button>
+    </div>
+</section>
+
+</div>
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sobre mi - JL Portafolio</title>
+    <link rel="stylesheet" href="css/style.css" type="text/css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Acme&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Luckiest+Guy&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header>
+        <h1 class="titulo" style="color: rgba(175, 138, 250, 1); font-size: xxx-large;">JL Portafolio</h1>
+    </header>
+
+    <div class="nav-bg">
+        <nav class="navegacion-principal contenedor">
+            <a href="index.html">Inicio</a>
+            <a href="sobre-mi.html">Sobre mi</a>
+            <a href="works.html">Works</a>
+            <a href="contactame.html">Contactame</a>
+        </nav>
+    </div>
+
+    <div class="sobre-mi-contenedor">
+
+        <section class="sc2">
+            <h1 class="sobre1">Sobre mi</h1>
+            <ul>
+                <li>domino la suite de adobe (Photoshop, illustrator, Premiere, After effects)</li>
+                <li>Conocimiento en manejo de fotografía digital.</li>
+                <li>Conocimiento con el manejo de cámaras.</li>
+                <li>Adaptabilidad al trabajo en grupo.</li>
+                <li>Capacidad de liderazgo</li>
+                <li>Buena disponibilidad</li>
+            </ul>
+        </section>
+
+        <section class="sc-info">
+
+            <div class="info-bloque">
+                <span class="info-titulo-vertical">Softwares</span>
+                <div class="logos-grid">
+    <div class="logo logo-ai"><img src="img/illustrator.png" alt=""></div>   <!-- Illustrator -->
+    <div class="logo logo-ae"><img src="img/after.png" alt=""></div>   <!-- After Effects -->
+    <div class="logo logo-ps"><img src="img/photoshop.png" alt=""></div>   <!-- Photoshop -->
+    <div class="logo logo-pr"><img src="img/premiere.png" alt=""></div>   <!-- Premiere -->
+    <div class="logo logo-pr"><img src="img/figma.png" alt=""></div>   <!-- Figma -->
+</div>
+            </div>
+
+            <div class="info-bloque">
+                <h2>Lenguajes</h2>
+                <p>Inglés B2</p>
+            </div>
+
+            <div class="info-bloque">
+                <h2>Experiencia</h2>
+                <p>practicante en <br>Flores el Aljibe S.A.S</p>
+            </div>
+
+        </section>
+    </div>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JL Portafolio</title>
+    <link rel="stylesheet" href="css/style.css" type="text/css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Acme&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Luckiest+Guy&display=swap" rel="stylesheet">
+</head>
+<meta name="description" content="Jl Portafolio">
+<head>
+<body>
+    <header>
+        <h1 class="titulo" style="color: rgba(175, 138, 250, 1); font-size: xxx-large;">JL Portafolio</h1>
+    </header>
+    <div class="nav-bg">
+        <nav class="navegacion-principal contenedor">
+            <a href="index.html">Inicio</a>
+            <a href="sobre-mi.html">Sobre mi</a>
+            <a href="works.html">Works</a>
+            <a href="contactame.html">Contactame</a>
+        </nav>
+        </div>
+    <section class="sc3">
+  <div class="carrusel">
+    <div class="carrusel-exterior" id="carouselOuter">
+      <div class="carousel-track" id="carouselTrack">
+        <div class="carousel-slide"><img src="img/img1.png" alt="Work 1"><span class="label">Work 01</span></div>
+        <div class="carousel-slide"><img src="img/img2.png" alt="Work 2"><span class="label">Work 02</span></div>
+        <div class="carousel-slide"><img src="img/img3.png" alt="Work 3"><span class="label">Work 03</span></div>
+        <div class="carousel-slide"><img src="img/img4.png" alt="Work 4"><span class="label">Work 04</span></div>
+        <div class="carousel-slide"><img src="img/img5.png" alt="Work 5"><span class="label">Work 05</span></div>
+        <div class="carousel-slide"><img src="img/img6.png" alt="Work 6"><span class="label">Work 06</span></div>
+        <div class="carousel-slide"><img src="img/img7.png" alt="Work 7"><span class="label">Work 07</span></div>
+        <div class="carousel-slide"><img src="img/img8.png" alt="Work 8"><span class="label">Work 08</span></div>
+        <div class="carousel-slide">
+          <video src="img/video1.mp4" controls muted loop playsinline></video>
+          <span class="label">Video</span>
+        </div>
+      </div>
+      <button class="arrow-btn arrow-left" id="prevBtn" aria-label="Anterior">&#8592;</button>
+      <button class="arrow-btn arrow-right" id="nextBtn" aria-label="Siguiente">&#8594;</button>
+    </div>
+    <div class="progress-bar"><div class="progress-fill" id="progressFill"></div></div>
+    <div class="thumbs" id="thumbsRow">
+      <div class="thumb active"><img src="img/img1.png" alt=""></div>
+      <div class="thumb"><img src="img/img2.png" alt=""></div>
+      <div class="thumb"><img src="img/img3.png" alt=""></div>
+      <div class="thumb"><img src="img/img4.png" alt=""></div>
+      <div class="thumb"><img src="img/img5.png" alt=""></div>
+      <div class="thumb"><img src="img/img6.png" alt=""></div>
+      <div class="thumb"><img src="img/img7.png" alt=""></div>
+      <div class="thumb"><img src="img/img8.png" alt=""></div>
+      <div class="thumb"><span class="thumb-video">▶ video</span></div>
+    </div>
+    <div class="dots" id="dotsRow"></div>
+  </div>
+    </section>
+    <script>
+const total = 9;
+let cur = 0;
+const track = document.getElementById('carouselTrack');
+const dotsRow = document.getElementById('dotsRow');
+const thumbs = document.getElementById('thumbsRow').querySelectorAll('.thumb');
+const fill = document.getElementById('progressFill');
+
+for(let i = 0; i < total; i++){
+  const d = document.createElement('span');
+  d.className = 'dot' + (i === 0 ? ' active' : '');
+  d.onclick = () => goTo(i);
+  dotsRow.appendChild(d);
+}
+
+function goTo(n){
+  cur = (n + total) % total;
+  track.style.transform = `translateX(-${cur * 100}%)`;
+  document.querySelectorAll('.dot').forEach((d, i) => d.classList.toggle('active', i === cur));
+  thumbs.forEach((t, i) => t.classList.toggle('active', i === cur));
+  fill.style.width = ((cur + 1) / total * 100) + '%';
+  track.querySelectorAll('video').forEach(v => v.pause());
+}
+
+document.getElementById('prevBtn').onclick = () => goTo(cur - 1);
+document.getElementById('nextBtn').onclick = () => goTo(cur + 1);
+thumbs.forEach((t, i) => t.onclick = () => goTo(i));
+
+const outer = document.getElementById('carouselOuter');
+let sx = 0;
+outer.addEventListener('touchstart', e => { sx = e.touches[0].clientX; }, { passive: true });
+outer.addEventListener('touchend', e => {
+  const dx = e.changedTouches[0].clientX - sx;
+  if(Math.abs(dx) > 40) goTo(dx < 0 ? cur + 1 : cur - 1);
+});
+
+goTo(0);
+</script>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head class="acme-regular ">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JL Portafolio</title>
+    <link rel="stylesheet" href="css/style.css" type="text/css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Acme&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Luckiest+Guy&display=swap" rel="stylesheet">
+
+</head>
+<meta name="description" content="Jl Portafolio">
+
+<body>
+    <header>
+        <h1 class="titulo" style="color: rgba(175, 138, 250, 1); font-size: xxx-large;">JL Portafolio</h1>
+    </header>
+    <div class="nav-bg">
+        <nav class="navegacion-principal contenedor">
+            <a href="index.html">Inicio</a>
+            <a href="sobre-mi.html">Sobre mi</a>
+            <a href="works.html">Works</a>
+            <a href="contactame.html">Contactame</a>
+        </nav>
+
+    </div>
+   <section class="sc1">
+    <div class="sc1-texto">
+        <h2 class="soy">soy un</h2>
+        <h2 class="diseñador">diseñador grafico</h2>
+        <img class="img1" src="img/me llamo2.png" alt="">
+    </div>
+
+   <div class="hero-foto-wrap">
+    <div class="hero-circulo-bg">
+    <img class="hero-foto" src="img/yo.jpeg" alt="Jhoan Laverde">
+</section>
+</body>
+</html>
